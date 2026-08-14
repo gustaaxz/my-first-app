@@ -80,14 +80,25 @@ O Expo instalará e abrirá automaticamente o projeto no seu emulador.
 
 ---
 
-## 📁 4. Estrutura Padrão do Projeto
+## 🧹 4. Limpando o Código Inicial (Resetar Projeto)
+
+Quando estiver pronto para iniciar seu próprio código em uma tela limpa, você pode mover o código de modelo para a pasta `/app-example`:
+
+```bash
+npm run reset-project
+```
+
+> ⚠️ **Importante:** Certifique-se de parar o servidor `npx expo start` (`Ctrl + C`) antes de rodar o `npm run reset-project` para evitar travamentos de arquivo no Windows.
+
+---
+
+## 📁 5. Estrutura Padrão do Projeto
 
 ```text
 meu-primeiro-app/
 ├── app/                  # Telas e rotas (Expo Router - baseado em arquivos)
 │   ├── _layout.tsx       # Layout principal das telas
-│   ├── index.tsx         # Tela inicial da aplicação
-│   └── explore.tsx       # Segunda tela de exemplo
+│   └── index.tsx         # Tela inicial da aplicação
 ├── assets/               # Imagens, fontes e ícones do aplicativo
 ├── components/           # Componentes reutilizáveis de UI
 ├── app.json              # Configurações do Expo (nome, ícone, splash screen, etc.)
@@ -96,18 +107,19 @@ meu-primeiro-app/
 
 ---
 
-## 💡 5. Comandos Úteis
+## 💡 6. Comandos Úteis
 
 | Comando | Descrição |
 | :--- | :--- |
 | `npx expo start` | Inicia o servidor de desenvolvimento Expo. |
 | `npx expo start -c` | Limpa o cache do Metro Bundler e inicia o servidor. |
 | `npm run android` | Abre o projeto direto no emulador Android conectado. |
+| `npm run reset-project` | Limpa o código de exemplo e cria uma pasta `/app` com tela em branco. |
 | `npx expo install <package>` | Instala bibliotecas compatíveis com a versão atual do Expo SDK. |
 
 ---
 
-## 📦 6. Gerando o APK/AAB para Produção (EAS Build)
+## 📦 7. Gerando o APK/AAB para Produção (EAS Build)
 
 Quando seu app estiver pronto para ser instalado no celular como um aplicativo independente (APK) ou publicado na Google Play Store:
 
